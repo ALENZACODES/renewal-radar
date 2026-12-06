@@ -25,7 +25,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 6.28,
     "posted": 6.357,
@@ -117,7 +117,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 5.69,
     "posted": 5.69,
@@ -180,7 +180,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": null,
     "posted": null,
@@ -276,7 +276,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.74,
     "posted": null,
@@ -339,7 +339,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.79,
     "posted": 4.79,
@@ -402,7 +402,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.94,
     "posted": null,
@@ -529,7 +529,7 @@
     },
     {
      "ok": false,
-     "reason": "web archive is rate-limiting requests; no recent Common Crawl copy",
+     "reason": "newest web-archive copy (20260512) is older than 14 days; no recent Common Crawl copy",
      "tier": "archive"
     }
    ],
@@ -561,7 +561,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 5.5,
     "posted": 5.5,
@@ -627,7 +627,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 5.69,
     "posted": 5.69,
@@ -690,7 +690,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 6.22,
     "posted": 6.22,
@@ -777,7 +777,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 6.29,
     "posted": 6.29,
@@ -888,13 +888,23 @@
     }
    },
    "source_url": "https://antriminvestments.com/lending-guidelines/",
-   "tier": "primary",
-   "tier_label": "Live",
+   "tier": "cache",
+   "tier_label": "Last good reading",
    "tried": [
     {
-     "ok": true,
-     "reason": "ok",
+     "ok": false,
+     "reason": "no rates found",
      "tier": "primary"
+    },
+    {
+     "ok": false,
+     "reason": "no rates found",
+     "tier": "backup1"
+    },
+    {
+     "ok": true,
+     "reason": "saved 2026-12-05T20:38:10+00:00",
+     "tier": "cache"
     }
    ],
    "type": "alternative",
@@ -913,13 +923,13 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.5 days ago within 0.00 points",
+      "detail": "no independent second reading yet",
       "level": 3,
       "name": "corroborated",
-      "ok": true
+      "ok": false
      }
     ],
-    "level": 3,
+    "level": 2,
     "of": 3
    }
   },
@@ -1146,7 +1156,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 6.33,
     "posted": null,
@@ -1211,7 +1221,7 @@
  },
  "banks": [
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 5.14,
     "posted": 6.19,
@@ -1289,7 +1299,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 5.29,
     "posted": 6.14,
@@ -1373,7 +1383,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 6.19,
     "posted": 6.19,
@@ -1485,7 +1495,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 5.34,
     "posted": 6.49,
@@ -1560,7 +1570,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 6.18,
     "posted": 6.18,
@@ -1636,7 +1646,7 @@
  ],
  "credit_unions": [
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 5.09,
     "posted": 6.29,
@@ -1713,7 +1723,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.99,
     "posted": 6.49,
@@ -1777,13 +1787,13 @@
       "ok": true
      },
      {
-      "detail": "no independent second reading yet",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
-      "ok": false
+      "ok": true
      }
     ],
-    "level": 2,
+    "level": 3,
     "of": 3
    }
   },
@@ -1819,7 +1829,7 @@
     },
     {
      "ok": false,
-     "reason": "web archive is rate-limiting requests; no recent Common Crawl copy",
+     "reason": "newest web-archive copy (20260807) is older than 14 days; no recent Common Crawl copy",
      "tier": "archive"
     }
    ],
@@ -1930,7 +1940,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.89,
     "posted": 6.09,
@@ -2001,7 +2011,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 5.04,
     "posted": 6.04,
@@ -2073,7 +2083,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.59,
@@ -2136,7 +2146,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.94,
     "posted": 4.94,
@@ -2208,7 +2218,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 5.34,
     "posted": 5.34,
@@ -2277,7 +2287,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.34,
     "posted": 4.34,
@@ -2348,7 +2358,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.59,
@@ -2414,7 +2424,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.99,
     "posted": 4.99,
@@ -2480,7 +2490,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.94,
@@ -2548,7 +2558,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.3,
     "posted": 4.3,
@@ -2620,7 +2630,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.49,
     "posted": 4.49,
@@ -2683,7 +2693,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.74,
     "posted": 4.84,
@@ -2786,7 +2796,7 @@
     },
     {
      "ok": false,
-     "reason": "web archive is rate-limiting requests; no recent Common Crawl copy",
+     "reason": "newest web-archive copy (20260717) is older than 14 days; no recent Common Crawl copy",
      "tier": "archive"
     }
    ],
@@ -2794,7 +2804,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 6.1,
@@ -2874,7 +2884,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.64,
     "posted": 4.64,
@@ -2934,7 +2944,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.49,
     "posted": 4.49,
@@ -2997,7 +3007,7 @@
    }
   },
   {
-   "as_of": "2026-12-05T20:38:10+00:00",
+   "as_of": "2026-12-06T07:43:55+00:00",
    "five_year": {
     "advertised": 4.64,
     "posted": 4.64,
@@ -3071,14 +3081,14 @@
    }
   }
  ],
- "refreshed_at": "2026-12-05T20:38:10+00:00",
+ "refreshed_at": "2026-12-06T07:43:55+00:00",
  "summary": {
   "archive": 1,
   "backup1": 2,
   "boc_typical": 1,
-  "cache": 0,
+  "cache": 1,
   "not_public": 12,
-  "primary": 33,
+  "primary": 32,
   "published": 0,
   "unavailable": 6
  },
