@@ -1,6 +1,6 @@
 {
  "P025": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://dmtsms.scotiabank.com/api/rates/daily/nonspecialmortgage",
   "rows": [
@@ -128,7 +128,7 @@
   "level": 3
  },
  "P021": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.rbcroyalbank.com/mortgages/mortgage-rates.html",
   "rows": [
@@ -148,7 +148,7 @@
     60,
     "variable",
     "special",
-    4.4
+    4.65
    ],
    [
     60,
@@ -160,7 +160,7 @@
     60,
     "variable",
     "special_insured",
-    4.1
+    4.35
    ],
    [
     12,
@@ -250,7 +250,7 @@
   "level": 3
  },
  "P029": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.cibconline.cibc.com/ebm-pno/api/v1/json/productRatesLegacy?lobId=5&sourceProductCode=FRCM%2c5YRVARCLO%2cFOM%2cVROM%2c",
   "rows": [
@@ -258,49 +258,49 @@
     36,
     "variable",
     "special",
-    4.4
+    4.65
    ],
    [
     60,
     "variable",
     "special",
-    4.45
+    4.7
    ],
    [
     36,
     "variable",
     "special_insured",
-    3.75
+    4.0
    ],
    [
     36,
     "variable",
     "posted",
-    4.7
+    4.95
    ],
    [
     60,
     "variable",
     "posted",
-    4.7
+    4.95
    ],
    [
     60,
     "variable",
     "special_insured",
-    3.8
+    4.05
    ],
    [
     60,
     "open",
     "posted",
-    8.0
+    8.25
    ],
    [
     60,
     "open",
     "special_insured",
-    7.25
+    7.5
    ],
    [
     12,
@@ -462,7 +462,7 @@
   "level": 3
  },
  "P035": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.desjardins.com/en/mortgage/mortgage-rates.html",
   "rows": [
@@ -646,7 +646,7 @@
   "level": 3
  },
  "P031": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.nbc.ca/personal/mortgages/rates.html",
   "rows": [
@@ -744,7 +744,7 @@
   "level": 3
  },
  "CU04": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://servus.ca/rates",
   "rows": [
@@ -866,7 +866,7 @@
   "level": 3
  },
  "CU05": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.alterna.ca/en/rates/mortgages",
   "rows": [
@@ -1006,7 +1006,7 @@
   "level": 3
  },
  "CU07": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.firstontario.com/personal/rates/",
   "rows": [
@@ -1110,7 +1110,7 @@
   "level": 3
  },
  "P023": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.td.com/ca/en/personal-banking/products/mortgages/mortgage-rates",
   "rows": [
@@ -1334,7 +1334,7 @@
     60,
     "variable",
     "posted",
-    4.85
+    5.1
    ],
    [
     60,
@@ -1346,37 +1346,13 @@
     60,
     "variable",
     "special",
-    4.49
+    4.74
    ],
    [
     60,
     "variable",
     "special_insured",
-    5.25
-   ],
-   [
-    60,
-    "open",
-    "posted",
-    4.85
-   ],
-   [
-    60,
-    "open",
-    "discount",
-    -3.15
-   ],
-   [
-    60,
-    "open",
-    "special",
-    8.0
-   ],
-   [
-    60,
-    "open",
-    "special_insured",
-    8.0
+    5.5
    ],
    [
     12,
@@ -1401,12 +1377,36 @@
     "open",
     "special_insured",
     9.95
+   ],
+   [
+    60,
+    "open",
+    "posted",
+    5.1
+   ],
+   [
+    60,
+    "open",
+    "discount",
+    -3.15
+   ],
+   [
+    60,
+    "open",
+    "special",
+    8.25
+   ],
+   [
+    60,
+    "open",
+    "special_insured",
+    8.25
    ]
   ],
   "level": 3
  },
  "CU10": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.conexus.ca/rates/mortgage-rates",
   "rows": [
@@ -1462,37 +1462,37 @@
     60,
     "variable",
     "posted",
-    4.04
+    4.29
    ],
    [
     48,
     "variable",
     "posted",
-    4.04
+    4.29
    ],
    [
     36,
     "variable",
     "posted",
-    4.04
+    4.29
    ],
    [
     24,
     "variable",
     "posted",
-    4.04
+    4.29
    ],
    [
     12,
     "variable",
     "posted",
-    4.04
+    4.29
    ]
   ],
   "level": 3
  },
  "CU11": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.yncu.com/resources/rates/mortgage-rates",
   "rows": [
@@ -1536,13 +1536,13 @@
     60,
     "variable",
     "posted",
-    4.05
+    4.3
    ]
   ],
   "level": 3
  },
  "CU09": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.affinitycu.ca/rates/mortgage-rates",
   "rows": [
@@ -1616,7 +1616,7 @@
   "level": 3
  },
  "CU08": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.libro.ca/rates-fees/mortgage/",
   "rows": [
@@ -1624,7 +1624,7 @@
     60,
     "variable",
     "posted",
-    4.4
+    4.65
    ],
    [
     60,
@@ -1678,7 +1678,7 @@
   "level": 3
  },
  "CU12": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.synergycu.ca/en/rates/mortgages",
   "rows": [
@@ -1746,7 +1746,7 @@
   "level": 3
  },
  "CU14": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.accesscu.ca/en/rates",
   "rows": [
@@ -1784,7 +1784,7 @@
   "level": 3
  },
  "CU15": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://beemcreditunion.ca/rates",
   "rows": [
@@ -1900,7 +1900,7 @@
   "level": 3
  },
  "CU13": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://cccu.ca/financial-tools/rates/mortgage-rates/",
   "rows": [
@@ -1908,19 +1908,19 @@
     12,
     "fixed_closed",
     "posted",
-    5.7
+    5.95
    ],
    [
     60,
     "fixed_closed",
     "posted_insured",
-    4.0
+    4.25
    ],
    [
     60,
     "fixed_closed",
     "posted",
-    4.3
+    4.55
    ],
    [
     6,
@@ -1932,25 +1932,25 @@
     24,
     "fixed_closed",
     "posted",
-    4.79
+    4.84
    ],
    [
     36,
     "fixed_closed",
     "posted",
-    4.74
+    4.89
    ],
    [
     36,
     "fixed_closed",
     "posted_insured",
-    4.64
+    4.79
    ],
    [
     48,
     "fixed_closed",
     "posted",
-    4.79
+    4.94
    ],
    [
     84,
@@ -1968,7 +1968,7 @@
   "level": 3
  },
  "CU17": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.innovationcu.ca/personal/borrowing/mortgage-rates.html",
   "rows": [
@@ -2096,7 +2096,7 @@
   "level": 3
  },
  "CU19": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://scu.mb.ca/rates/borrowing",
   "rows": [
@@ -2164,7 +2164,7 @@
   "level": 3
  },
  "CU06": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.duca.com/assets/pdf/Media_CXP/Rates/Early Prepayment Charges and Interest Rate Differential (IRD).pdf",
   "rows": [
@@ -2202,7 +2202,7 @@
   "level": 3
  },
  "ALT04": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://communitytrust.com/mortgage-rates/",
   "rows": [
@@ -2240,7 +2240,7 @@
   "level": 3
  },
  "ALT05": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://bwbbrokerinfo.ca/mortgage-rates/",
   "rows": [
@@ -2266,7 +2266,7 @@
   "level": 3
  },
  "ALT02": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.eqbank.ca/residential/mortgage-rates",
   "rows": [
@@ -2328,7 +2328,7 @@
     60,
     "variable",
     "posted",
-    7.19
+    7.438
    ],
    [
     60,
@@ -2346,7 +2346,7 @@
   "level": 2
  },
  "CU18": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "backup1",
   "url": "https://www.kawarthacu.com/rates",
   "rows": [
@@ -2354,25 +2354,25 @@
     36,
     "fixed_closed",
     "posted",
-    4.69
+    5.04
    ],
    [
     36,
     "fixed_closed",
     "special",
-    4.24
+    4.59
    ],
    [
     60,
     "fixed_closed",
     "posted",
-    4.29
+    4.64
    ]
   ],
   "level": 3
  },
  "ALT07": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.rfa.ca/prime",
   "rows": [
@@ -2410,7 +2410,7 @@
   "level": 3
  },
  "ALT09": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.cmls.ca/what-we-do/cmls-residential/mortgage-rates",
   "rows": [
@@ -2496,19 +2496,19 @@
     36,
     "variable",
     "special",
-    5.0
+    5.25
    ],
    [
     60,
     "variable",
     "special",
-    4.9
+    5.15
    ]
   ],
   "level": 3
  },
  "ALT08": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.peoplesgroup.com/personal/resources/mortgage-rates",
   "rows": [
@@ -2558,7 +2558,7 @@
   "level": 3
  },
  "ALT14": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://efforttrust.com/trust-banking-mortgage-rates.php",
   "rows": [
@@ -2614,7 +2614,7 @@
   "level": 3
  },
  "ALT15": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://communitytrust.com/questbank/mortgage-rates/",
   "rows": [
@@ -2652,7 +2652,7 @@
   "level": 3
  },
  "CU20": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "backup1",
   "url": "https://www.tandia.com/rates",
   "rows": [
@@ -2756,7 +2756,7 @@
   "level": 3
  },
  "ALT20": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://antriminvestments.com/lending-guidelines/",
   "rows": [
@@ -2767,10 +2767,10 @@
     6.49
    ]
   ],
-  "level": 2
+  "level": 3
  },
  "ALT16": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://www.hanabank.ca/pb/pu/pbpu008s01",
   "rows": [
@@ -2866,7 +2866,7 @@
   "level": 3
  },
  "ALT18": {
-  "at": "2026-12-10T03:15:11+00:00",
+  "at": "2026-12-10T22:58:33+00:00",
   "tier": "primary",
   "url": "https://b2bbank.com/advisor-broker-rates/mortgage-rates",
   "rows": [
@@ -2874,19 +2874,19 @@
     6,
     "fixed_closed",
     "posted",
-    8.25
+    8.99
    ],
    [
     6,
     "open",
     "posted",
-    9.15
+    9.99
    ],
    [
     12,
     "open",
     "posted",
-    9.15
+    9.99
    ],
    [
     12,
@@ -2931,6 +2931,6 @@
     7.14
    ]
   ],
-  "level": 3
+  "level": 2
  }
 }
