@@ -25,7 +25,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 6.28,
     "posted": 6.357,
@@ -117,7 +117,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 5.69,
     "posted": 5.69,
@@ -169,7 +169,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -180,7 +180,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": null,
     "posted": null,
@@ -226,7 +226,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -276,7 +276,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.74,
     "posted": null,
@@ -328,7 +328,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -339,7 +339,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.84,
     "posted": 4.84,
@@ -391,7 +391,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -402,7 +402,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.94,
     "posted": null,
@@ -463,7 +463,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -529,7 +529,7 @@
     },
     {
      "ok": false,
-     "reason": "newest web-archive copy (20260816) is older than 14 days; no recent Common Crawl copy",
+     "reason": "web archive is rate-limiting requests; no recent Common Crawl copy",
      "tier": "archive"
     }
    ],
@@ -561,7 +561,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 5.5,
     "posted": 5.5,
@@ -616,7 +616,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -627,7 +627,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 5.69,
     "posted": 5.69,
@@ -679,7 +679,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -690,7 +690,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 6.22,
     "posted": 6.22,
@@ -742,7 +742,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -777,7 +777,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 6.29,
     "posted": 6.29,
@@ -838,13 +838,13 @@
       "ok": true
      },
      {
-      "detail": "moved 0.74 points since the reading 0.8 days ago; awaiting confirmation",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
-      "ok": false
+      "ok": true
      }
     ],
-    "level": 2,
+    "level": 3,
     "of": 3
    }
   },
@@ -888,13 +888,23 @@
     }
    },
    "source_url": "https://antriminvestments.com/lending-guidelines/",
-   "tier": "primary",
-   "tier_label": "Live",
+   "tier": "cache",
+   "tier_label": "Last good reading",
    "tried": [
     {
-     "ok": true,
-     "reason": "ok",
+     "ok": false,
+     "reason": "no rates found",
      "tier": "primary"
+    },
+    {
+     "ok": false,
+     "reason": "no rates found",
+     "tier": "backup1"
+    },
+    {
+     "ok": true,
+     "reason": "saved 2026-12-10T22:58:33+00:00",
+     "tier": "cache"
     }
    ],
    "type": "alternative",
@@ -913,13 +923,13 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "no independent second reading yet",
       "level": 3,
       "name": "corroborated",
-      "ok": true
+      "ok": false
      }
     ],
-    "level": 3,
+    "level": 2,
     "of": 3
    }
   },
@@ -1042,7 +1052,7 @@
     },
     {
      "ok": false,
-     "reason": "web archive returned 404; no recent Common Crawl copy",
+     "reason": "web archive is rate-limiting requests; no recent Common Crawl copy",
      "tier": "archive"
     }
    ],
@@ -1172,7 +1182,7 @@
    "tried": [
     {
      "ok": false,
-     "reason": "no rates found",
+     "reason": "ConnectionError",
      "tier": "primary"
     },
     {
@@ -1216,12 +1226,12 @@
  "anchor": {
   "boc_5y_posted": 6.19,
   "boc_5y_posted_date": "2026-12-09",
-  "goc_5y": 3.36,
-  "goc_5y_date": "2026-12-09"
+  "goc_5y": 3.33,
+  "goc_5y_date": "2026-12-10"
  },
  "banks": [
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 5.14,
     "posted": 6.19,
@@ -1288,7 +1298,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -1299,7 +1309,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 5.29,
     "posted": 6.14,
@@ -1383,7 +1393,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 6.19,
     "posted": 6.19,
@@ -1441,7 +1451,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -1495,42 +1505,42 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
-    "advertised": 5.34,
+    "advertised": 5.44,
     "posted": 6.49,
-    "special": 5.34
+    "special": 5.44
    },
    "id": "P029",
    "lender_specific": true,
    "name": "CIBC",
    "rates": {
     "12": {
-     "posted": 5.14,
-     "special": 5.09
+     "posted": 5.29,
+     "special": 5.24
     },
     "120": {
      "posted": 6.79
     },
     "24": {
-     "posted": 5.24,
-     "special": 4.84
+     "posted": 5.39,
+     "special": 4.99
     },
     "36": {
      "posted": 6.14,
-     "special": 5.09
+     "special": 5.24
     },
     "48": {
      "posted": 6.19,
-     "special": 5.24
+     "special": 5.34
     },
     "60": {
      "posted": 6.49,
-     "special": 5.34
+     "special": 5.44
     },
     "84": {
      "posted": 6.3,
-     "special": 5.54
+     "special": 5.64
     }
    },
    "source_url": "https://www.cibconline.cibc.com/ebm-pno/api/v1/json/productRatesLegacy?lobId=5&sourceProductCode=FRCM%2c5YRVARCLO%2cFOM%2cVROM%2c",
@@ -1570,7 +1580,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 6.18,
     "posted": 6.18,
@@ -1646,7 +1656,7 @@
  ],
  "credit_unions": [
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 5.09,
     "posted": 6.29,
@@ -1950,7 +1960,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.89,
     "posted": 6.09,
@@ -2010,7 +2020,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2021,7 +2031,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 5.04,
     "posted": 6.04,
@@ -2082,7 +2092,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2093,7 +2103,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.59,
@@ -2156,7 +2166,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 5.04,
     "posted": 5.04,
@@ -2217,7 +2227,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2228,7 +2238,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 5.34,
     "posted": 5.34,
@@ -2286,7 +2296,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2297,7 +2307,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.49,
     "posted": 4.49,
@@ -2357,7 +2367,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2368,7 +2378,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.59,
@@ -2423,7 +2433,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2434,7 +2444,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.99,
     "posted": 4.99,
@@ -2489,7 +2499,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2500,7 +2510,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.94,
@@ -2557,7 +2567,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2568,7 +2578,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.55,
     "posted": 4.55,
@@ -2629,7 +2639,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.25 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2640,7 +2650,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.49,
     "posted": 4.49,
@@ -2692,7 +2702,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2703,7 +2713,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.74,
     "posted": 4.84,
@@ -2764,7 +2774,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2806,7 +2816,7 @@
     },
     {
      "ok": false,
-     "reason": "newest web-archive copy (20260717) is older than 14 days; no recent Common Crawl copy",
+     "reason": "web archive is rate-limiting requests; no recent Common Crawl copy",
      "tier": "archive"
     }
    ],
@@ -2814,7 +2824,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 6.1,
@@ -2838,7 +2848,7 @@
     },
     "36": {
      "posted": 6.05,
-     "special": 4.59
+     "special": 4.64
     },
     "48": {
      "posted": 6.05,
@@ -2883,7 +2893,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.05 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2894,7 +2904,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.64,
     "posted": 4.64,
@@ -2943,7 +2953,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.35 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2954,7 +2964,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.59,
@@ -3006,7 +3016,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -3017,7 +3027,7 @@
    }
   },
   {
-   "as_of": "2026-12-10T22:58:33+00:00",
+   "as_of": "2026-12-11T15:18:24+00:00",
    "five_year": {
     "advertised": 4.64,
     "posted": 4.64,
@@ -3080,7 +3090,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.8 days ago within 0.00 points",
+      "detail": "matches the reading from 0.7 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -3091,14 +3101,14 @@
    }
   }
  ],
- "refreshed_at": "2026-12-10T22:58:33+00:00",
+ "refreshed_at": "2026-12-11T15:18:24+00:00",
  "summary": {
   "archive": 1,
   "backup1": 2,
   "boc_typical": 1,
-  "cache": 2,
+  "cache": 3,
   "not_public": 12,
-  "primary": 31,
+  "primary": 30,
   "published": 0,
   "unavailable": 6
  },
