@@ -25,7 +25,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 6.28,
     "posted": 6.357,
@@ -117,7 +117,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 5.69,
     "posted": 5.69,
@@ -180,7 +180,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": null,
     "posted": null,
@@ -276,7 +276,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.74,
     "posted": null,
@@ -339,7 +339,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.84,
     "posted": 4.84,
@@ -402,7 +402,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.94,
     "posted": null,
@@ -561,7 +561,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 5.5,
     "posted": 5.5,
@@ -627,7 +627,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 5.69,
     "posted": 5.69,
@@ -690,7 +690,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T06:43:01+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 6.22,
     "posted": 6.22,
@@ -717,23 +717,13 @@
     }
    },
    "source_url": "https://www.hanabank.ca/pb/pu/pbpu008s01",
-   "tier": "cache",
-   "tier_label": "Last good reading",
+   "tier": "primary",
+   "tier_label": "Live",
    "tried": [
     {
-     "ok": false,
-     "reason": "ConnectionError",
-     "tier": "primary"
-    },
-    {
-     "ok": false,
-     "reason": "no rates found",
-     "tier": "backup1"
-    },
-    {
      "ok": true,
-     "reason": "saved 2026-12-30T06:43:01+00:00",
-     "tier": "cache"
+     "reason": "ok",
+     "tier": "primary"
     }
    ],
    "type": "alternative",
@@ -752,13 +742,13 @@
       "ok": true
      },
      {
-      "detail": "no independent second reading yet",
+      "detail": "matches the reading from 1.0 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
-      "ok": false
+      "ok": true
      }
     ],
-    "level": 2,
+    "level": 3,
     "of": 3
    }
   },
@@ -787,7 +777,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 6.29,
     "posted": 6.29,
@@ -883,7 +873,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-30T06:43:01+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": null,
     "posted": null,
@@ -898,23 +888,13 @@
     }
    },
    "source_url": "https://antriminvestments.com/lending-guidelines/",
-   "tier": "cache",
-   "tier_label": "Last good reading",
+   "tier": "primary",
+   "tier_label": "Live",
    "tried": [
     {
-     "ok": false,
-     "reason": "no rates found",
-     "tier": "primary"
-    },
-    {
-     "ok": false,
-     "reason": "no rates found",
-     "tier": "backup1"
-    },
-    {
      "ok": true,
-     "reason": "saved 2026-12-30T06:43:01+00:00",
-     "tier": "cache"
+     "reason": "ok",
+     "tier": "primary"
     }
    ],
    "type": "alternative",
@@ -933,13 +913,13 @@
       "ok": true
      },
      {
-      "detail": "no independent second reading yet",
+      "detail": "matches the reading from 1.0 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
-      "ok": false
+      "ok": true
      }
     ],
-    "level": 2,
+    "level": 3,
     "of": 3
    }
   },
@@ -1213,7 +1193,7 @@
  },
  "banks": [
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 5.19,
     "posted": 6.19,
@@ -1291,7 +1271,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 5.24,
     "posted": 6.14,
@@ -1375,7 +1355,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 6.19,
     "posted": 6.19,
@@ -1487,7 +1467,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 5.44,
     "posted": 6.49,
@@ -1562,7 +1542,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 6.18,
     "posted": 6.18,
@@ -1638,7 +1618,7 @@
  ],
  "credit_unions": [
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 5.09,
     "posted": 6.29,
@@ -1896,7 +1876,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.89,
     "posted": 6.09,
@@ -1967,7 +1947,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 5.04,
     "posted": 6.04,
@@ -2039,7 +2019,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.59,
@@ -2102,7 +2082,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.99,
     "posted": 4.99,
@@ -2174,7 +2154,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 5.34,
     "posted": 5.34,
@@ -2243,7 +2223,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.49,
     "posted": 4.49,
@@ -2314,7 +2294,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.59,
@@ -2380,7 +2360,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.99,
     "posted": 4.99,
@@ -2446,7 +2426,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.94,
@@ -2514,7 +2494,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.55,
     "posted": 4.55,
@@ -2575,18 +2555,18 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.5 days ago within 0.00 points",
+      "detail": "no independent second reading yet",
       "level": 3,
       "name": "corroborated",
-      "ok": true
+      "ok": false
      }
     ],
-    "level": 3,
+    "level": 2,
     "of": 3
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.69,
     "posted": 4.69,
@@ -2649,7 +2629,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.74,
     "posted": 4.84,
@@ -2760,7 +2740,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 6.1,
@@ -2840,10 +2820,10 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
-    "advertised": 4.44,
-    "posted": 4.44,
+    "advertised": 4.64,
+    "posted": 4.64,
     "special": null
    },
    "id": "CU18",
@@ -2851,11 +2831,11 @@
    "name": "Kawartha",
    "rates": {
     "36": {
-     "posted": 4.84,
-     "special": 4.39
+     "posted": 5.04,
+     "special": 4.59
     },
     "60": {
-     "posted": 4.44
+     "posted": 4.64
     }
    },
    "source_url": "https://www.kawarthacu.com/rates",
@@ -2869,7 +2849,7 @@
     },
     {
      "ok": true,
-     "reason": "rediscovered: https://www.kawarthacu.com/personal/borrowing/mortgages",
+     "reason": "rediscovered: https://www.kawarthacu.com/personal/borrowing/mortgage-special",
      "tier": "backup1"
     }
    ],
@@ -2900,7 +2880,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.69,
     "posted": 4.69,
@@ -2952,7 +2932,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.5 days ago within 0.10 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2963,7 +2943,7 @@
    }
   },
   {
-   "as_of": "2026-12-30T19:40:37+00:00",
+   "as_of": "2026-12-31T06:40:10+00:00",
    "five_year": {
     "advertised": 4.64,
     "posted": 4.64,
@@ -3033,20 +3013,20 @@
    }
   }
  ],
- "refreshed_at": "2026-12-30T19:40:37+00:00",
+ "refreshed_at": "2026-12-31T06:40:10+00:00",
  "summary": {
   "archive": 1,
   "backup1": 2,
   "boc_typical": 1,
-  "cache": 2,
+  "cache": 0,
   "not_public": 12,
-  "primary": 29,
+  "primary": 31,
   "published": 0,
   "unavailable": 8
  },
  "verified": {
   "level1": 34,
   "level2": 34,
-  "level3": 30
+  "level3": 31
  }
 }
