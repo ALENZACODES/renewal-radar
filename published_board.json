@@ -25,7 +25,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 6.28,
     "posted": 6.357,
@@ -117,7 +117,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 5.69,
     "posted": 5.69,
@@ -169,7 +169,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -180,7 +180,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": null,
     "posted": null,
@@ -226,7 +226,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -276,7 +276,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.74,
     "posted": null,
@@ -328,7 +328,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -339,7 +339,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.84,
     "posted": 4.84,
@@ -391,7 +391,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -402,7 +402,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.94,
     "posted": null,
@@ -463,7 +463,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -561,7 +561,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 5.5,
     "posted": 5.5,
@@ -616,7 +616,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -627,7 +627,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 5.69,
     "posted": 5.69,
@@ -679,7 +679,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -717,13 +717,23 @@
     }
    },
    "source_url": "https://www.hanabank.ca/pb/pu/pbpu008s01",
-   "tier": "primary",
-   "tier_label": "Live",
+   "tier": "cache",
+   "tier_label": "Last good reading",
    "tried": [
     {
-     "ok": true,
-     "reason": "ok",
+     "ok": false,
+     "reason": "ConnectionError",
      "tier": "primary"
+    },
+    {
+     "ok": false,
+     "reason": "no rates found",
+     "tier": "backup1"
+    },
+    {
+     "ok": true,
+     "reason": "saved 2026-12-31T19:56:52+00:00",
+     "tier": "cache"
     }
    ],
    "type": "alternative",
@@ -742,13 +752,13 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "no independent second reading yet",
       "level": 3,
       "name": "corroborated",
-      "ok": true
+      "ok": false
      }
     ],
-    "level": 3,
+    "level": 2,
     "of": 3
    }
   },
@@ -777,7 +787,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 6.29,
     "posted": 6.29,
@@ -838,7 +848,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -888,13 +898,23 @@
     }
    },
    "source_url": "https://antriminvestments.com/lending-guidelines/",
-   "tier": "primary",
-   "tier_label": "Live",
+   "tier": "cache",
+   "tier_label": "Last good reading",
    "tried": [
     {
-     "ok": true,
-     "reason": "ok",
+     "ok": false,
+     "reason": "no rates found",
      "tier": "primary"
+    },
+    {
+     "ok": false,
+     "reason": "no rates found",
+     "tier": "backup1"
+    },
+    {
+     "ok": true,
+     "reason": "saved 2026-12-31T19:56:52+00:00",
+     "tier": "cache"
     }
    ],
    "type": "alternative",
@@ -913,13 +933,13 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "no independent second reading yet",
       "level": 3,
       "name": "corroborated",
-      "ok": true
+      "ok": false
      }
     ],
-    "level": 3,
+    "level": 2,
     "of": 3
    }
   },
@@ -1193,7 +1213,7 @@
  },
  "banks": [
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 5.19,
     "posted": 6.19,
@@ -1260,7 +1280,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -1271,7 +1291,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 5.24,
     "posted": 6.14,
@@ -1355,7 +1375,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 6.19,
     "posted": 6.19,
@@ -1413,7 +1433,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -1467,7 +1487,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 5.44,
     "posted": 6.49,
@@ -1542,7 +1562,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 6.18,
     "posted": 6.18,
@@ -1618,7 +1638,7 @@
  ],
  "credit_unions": [
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 5.09,
     "posted": 6.29,
@@ -1876,7 +1896,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.89,
     "posted": 6.09,
@@ -1936,7 +1956,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -1947,7 +1967,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 5.04,
     "posted": 6.04,
@@ -2008,7 +2028,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2019,7 +2039,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.59,
@@ -2082,7 +2102,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.99,
     "posted": 4.99,
@@ -2143,7 +2163,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2154,7 +2174,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 5.34,
     "posted": 5.34,
@@ -2212,7 +2232,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2223,7 +2243,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.49,
     "posted": 4.49,
@@ -2283,7 +2303,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2294,7 +2314,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.59,
@@ -2349,7 +2369,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2360,7 +2380,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.99,
     "posted": 4.99,
@@ -2415,7 +2435,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2426,7 +2446,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 4.94,
@@ -2483,7 +2503,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2494,7 +2514,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.55,
     "posted": 4.55,
@@ -2555,7 +2575,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2566,7 +2586,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.69,
     "posted": 4.69,
@@ -2618,7 +2638,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2629,7 +2649,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.74,
     "posted": 4.84,
@@ -2690,7 +2710,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2740,7 +2760,7 @@
    "verification": null
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.59,
     "posted": 6.1,
@@ -2809,7 +2829,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2820,7 +2840,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.44,
     "posted": 4.44,
@@ -2869,7 +2889,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.20 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2880,7 +2900,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.69,
     "posted": 4.69,
@@ -2932,7 +2952,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -2943,7 +2963,7 @@
    }
   },
   {
-   "as_of": "2026-12-31T19:56:52+00:00",
+   "as_of": "2027-01-01T07:07:30+00:00",
    "five_year": {
     "advertised": 4.64,
     "posted": 4.64,
@@ -3002,7 +3022,7 @@
       "ok": true
      },
      {
-      "detail": "matches the reading from 0.6 days ago within 0.00 points",
+      "detail": "matches the reading from 0.5 days ago within 0.00 points",
       "level": 3,
       "name": "corroborated",
       "ok": true
@@ -3013,20 +3033,20 @@
    }
   }
  ],
- "refreshed_at": "2026-12-31T19:56:52+00:00",
+ "refreshed_at": "2027-01-01T07:07:30+00:00",
  "summary": {
   "archive": 1,
   "backup1": 2,
   "boc_typical": 1,
-  "cache": 0,
+  "cache": 2,
   "not_public": 12,
-  "primary": 31,
+  "primary": 29,
   "published": 0,
   "unavailable": 8
  },
  "verified": {
   "level1": 34,
   "level2": 34,
-  "level3": 32
+  "level3": 30
  }
 }
